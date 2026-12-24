@@ -149,12 +149,6 @@
     <None Include="App.config" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\DVLD_Business\DVLD_Business.csproj">
-      <Project>{21775892-cc98-4b9f-b71f-fee911592663}</Project>
-      <Name>DVLD_Business</Name>
-    </ProjectReference>
-  </ItemGroup>
-  <ItemGroup>
     <None Include="Resources\icons8-group-48.png" />
   </ItemGroup>
   <ItemGroup>
@@ -189,6 +183,12 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="DVLD.ico" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="DVLD_Business\DVLD_Business.csproj">
+      <Project>{21775892-cc98-4b9f-b71f-fee911592663}</Project>
+      <Name>DVLD_Business</Name>
+    </ProjectReference>
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
