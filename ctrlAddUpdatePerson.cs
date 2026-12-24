@@ -54,7 +54,7 @@ namespace WindowsFormsApp4
              tbNationalNo.Text = _Person._NationalNo;
              tbAddress.Text = _Person._Address;
              tbPhone.Text = _Person._Phone;
-             cbCountry.SelectedIndex = _Person._NationalityCountryID - 1;
+             cbCountry.SelectedIndex = _Person.NationalityCountryID - 1;
 
              if (!string.IsNullOrEmpty(_Person._ImagePath))
              {
@@ -89,7 +89,7 @@ namespace WindowsFormsApp4
             _Person.Gendor       = rbMale.Checked ? (short)0 : (short)1;
             _Person._Email       = tbEmail.Text;
             _Person._NationalNo  = tbNationalNo.Text;
-            _Person._NationalityCountryID   = cbCountry.SelectedIndex + 1;
+            _Person.NationalityCountryID = cbCountry.SelectedIndex + 1;
             _Person._Address     = tbAddress.Text;
             _Person._Phone       = tbPhone.Text;
 

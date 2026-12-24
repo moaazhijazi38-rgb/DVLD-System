@@ -53,7 +53,7 @@ namespace WindowsFormsApp4
             laNationalNo.Text = _Person._NationalNo;
             laAddress.Text = _Person._Address;
             laPhone.Text = _Person._Phone;
-            laCountry.Text = _Person._NationalityCountryID.ToString();
+            laCountry.Text = _Person.CountryInfo._CountryName.ToString();
 
             pbImagePerson.ImageLocation = null;
 
@@ -78,6 +78,9 @@ namespace WindowsFormsApp4
             AddEditPerson_Form frm = new AddEditPerson_Form(_PersonID);
             frm.ShowDialog();
         }
+        private void laCountry_Click(object sender, EventArgs e)
+        {
 
+        }
     }
 }

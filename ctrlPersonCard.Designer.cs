@@ -257,6 +257,7 @@
             this.laCountry.Size = new System.Drawing.Size(31, 21);
             this.laCountry.TabIndex = 18;
             this.laCountry.Text = "???";
+            this.laCountry.Click += new System.EventHandler(this.laCountry_Click);
             // 
             // linkLabel1
             // 
