@@ -28,15 +28,15 @@
         /// </summary>
         private void InitializeComponent()
         {
-            this.label1 = new System.Windows.Forms.Label();
-            this.label2 = new System.Windows.Forms.Label();
-            this.label3 = new System.Windows.Forms.Label();
-            this.label4 = new System.Windows.Forms.Label();
-            this.label5 = new System.Windows.Forms.Label();
-            this.label6 = new System.Windows.Forms.Label();
-            this.label7 = new System.Windows.Forms.Label();
-            this.label8 = new System.Windows.Forms.Label();
-            this.label9 = new System.Windows.Forms.Label();
+            this.lblPersonID = new System.Windows.Forms.Label();
+            this.lblFullName = new System.Windows.Forms.Label();
+            this.lblNationalNo = new System.Windows.Forms.Label();
+            this.lblGendor = new System.Windows.Forms.Label();
+            this.lblEmail = new System.Windows.Forms.Label();
+            this.lblAddress = new System.Windows.Forms.Label();
+            this.lblDateOfBirth = new System.Windows.Forms.Label();
+            this.lblPhone = new System.Windows.Forms.Label();
+            this.lblCountry = new System.Windows.Forms.Label();
             this.pbImagePerson = new System.Windows.Forms.PictureBox();
             this.laPersonID = new System.Windows.Forms.Label();
             this.laName = new System.Windows.Forms.Label();
@@ -51,107 +51,108 @@
             ((System.ComponentModel.ISupportInitialize)(this.pbImagePerson)).BeginInit();
             this.SuspendLayout();
             // 
-            // label1
+            // lblPersonID
             // 
-            this.label1.AutoSize = true;
-            this.label1.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label1.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(19)))), ((int)(((byte)(29)))), ((int)(((byte)(46)))));
-            this.label1.Location = new System.Drawing.Point(20, 17);
-            this.label1.Name = "label1";
-            this.label1.Size = new System.Drawing.Size(87, 21);
-            this.label1.TabIndex = 0;
-            this.label1.Text = "PersonID: ";
+            this.lblPersonID.AutoSize = true;
+            this.lblPersonID.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblPersonID.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(19)))), ((int)(((byte)(29)))), ((int)(((byte)(46)))));
+            this.lblPersonID.Location = new System.Drawing.Point(20, 17);
+            this.lblPersonID.Name = "lblPersonID";
+            this.lblPersonID.Size = new System.Drawing.Size(87, 21);
+            this.lblPersonID.TabIndex = 0;
+            this.lblPersonID.Text = "PersonID: ";
             // 
-            // label2
+            // lblFullName
             // 
-            this.label2.AutoSize = true;
-            this.label2.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label2.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(19)))), ((int)(((byte)(29)))), ((int)(((byte)(46)))));
-            this.label2.Location = new System.Drawing.Point(20, 56);
-            this.label2.Name = "label2";
-            this.label2.Size = new System.Drawing.Size(60, 21);
-            this.label2.TabIndex = 1;
-            this.label2.Text = "Name:";
+            this.lblFullName.AutoSize = true;
+            this.lblFullName.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblFullName.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(19)))), ((int)(((byte)(29)))), ((int)(((byte)(46)))));
+            this.lblFullName.Location = new System.Drawing.Point(20, 56);
+            this.lblFullName.Name = "lblFullName";
+            this.lblFullName.Size = new System.Drawing.Size(60, 21);
+            this.lblFullName.TabIndex = 1;
+            this.lblFullName.Text = "Name:";
             // 
-            // label3
+            // lblNationalNo
             // 
-            this.label3.AutoSize = true;
-            this.label3.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label3.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(19)))), ((int)(((byte)(29)))), ((int)(((byte)(46)))));
-            this.label3.Location = new System.Drawing.Point(20, 95);
-            this.label3.Name = "label3";
-            this.label3.Size = new System.Drawing.Size(108, 21);
-            this.label3.TabIndex = 2;
-            this.label3.Text = "National No:";
+            this.lblNationalNo.AutoSize = true;
+            this.lblNationalNo.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblNationalNo.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(19)))), ((int)(((byte)(29)))), ((int)(((byte)(46)))));
+            this.lblNationalNo.Location = new System.Drawing.Point(20, 95);
+            this.lblNationalNo.Name = "lblNationalNo";
+            this.lblNationalNo.Size = new System.Drawing.Size(108, 21);
+            this.lblNationalNo.TabIndex = 2;
+            this.lblNationalNo.Text = "National No:";
             // 
-            // label4
+            // lblGendor
             // 
-            this.label4.AutoSize = true;
-            this.label4.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label4.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(19)))), ((int)(((byte)(29)))), ((int)(((byte)(46)))));
-            this.label4.Location = new System.Drawing.Point(20, 134);
-            this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(71, 21);
-            this.label4.TabIndex = 3;
-            this.label4.Text = "Gendor:";
+            this.lblGendor.AutoSize = true;
+            this.lblGendor.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblGendor.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(19)))), ((int)(((byte)(29)))), ((int)(((byte)(46)))));
+            this.lblGendor.Location = new System.Drawing.Point(20, 134);
+            this.lblGendor.Name = "lblGendor";
+            this.lblGendor.Size = new System.Drawing.Size(71, 21);
+            this.lblGendor.TabIndex = 3;
+            this.lblGendor.Text = "Gendor:";
             // 
-            // label5
+            // lblEmail
             // 
-            this.label5.AutoSize = true;
-            this.label5.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label5.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(19)))), ((int)(((byte)(29)))), ((int)(((byte)(46)))));
-            this.label5.Location = new System.Drawing.Point(20, 172);
-            this.label5.Name = "label5";
-            this.label5.Size = new System.Drawing.Size(57, 21);
-            this.label5.TabIndex = 4;
-            this.label5.Text = "Email:";
+            this.lblEmail.AutoSize = true;
+            this.lblEmail.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblEmail.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(19)))), ((int)(((byte)(29)))), ((int)(((byte)(46)))));
+            this.lblEmail.Location = new System.Drawing.Point(20, 172);
+            this.lblEmail.Name = "lblEmail";
+            this.lblEmail.Size = new System.Drawing.Size(57, 21);
+            this.lblEmail.TabIndex = 4;
+            this.lblEmail.Text = "Email:";
             // 
-            // label6
+            // lblAddress
             // 
-            this.label6.AutoSize = true;
-            this.label6.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label6.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(19)))), ((int)(((byte)(29)))), ((int)(((byte)(46)))));
-            this.label6.Location = new System.Drawing.Point(20, 216);
-            this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(74, 21);
-            this.label6.TabIndex = 5;
-            this.label6.Text = "Address:";
+            this.lblAddress.AutoSize = true;
+            this.lblAddress.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblAddress.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(19)))), ((int)(((byte)(29)))), ((int)(((byte)(46)))));
+            this.lblAddress.Location = new System.Drawing.Point(20, 216);
+            this.lblAddress.Name = "lblAddress";
+            this.lblAddress.Size = new System.Drawing.Size(74, 21);
+            this.lblAddress.TabIndex = 5;
+            this.lblAddress.Text = "Address:";
             // 
-            // label7
+            // lblDateOfBirth
             // 
-            this.label7.AutoSize = true;
-            this.label7.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label7.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(19)))), ((int)(((byte)(29)))), ((int)(((byte)(46)))));
-            this.label7.Location = new System.Drawing.Point(354, 95);
-            this.label7.Name = "label7";
-            this.label7.Size = new System.Drawing.Size(113, 21);
-            this.label7.TabIndex = 6;
-            this.label7.Text = "Date Of Birth:";
+            this.lblDateOfBirth.AutoSize = true;
+            this.lblDateOfBirth.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblDateOfBirth.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(19)))), ((int)(((byte)(29)))), ((int)(((byte)(46)))));
+            this.lblDateOfBirth.Location = new System.Drawing.Point(354, 95);
+            this.lblDateOfBirth.Name = "lblDateOfBirth";
+            this.lblDateOfBirth.Size = new System.Drawing.Size(113, 21);
+            this.lblDateOfBirth.TabIndex = 6;
+            this.lblDateOfBirth.Text = "Date Of Birth:";
             // 
-            // label8
+            // lblPhone
             // 
-            this.label8.AutoSize = true;
-            this.label8.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label8.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(19)))), ((int)(((byte)(29)))), ((int)(((byte)(46)))));
-            this.label8.Location = new System.Drawing.Point(354, 134);
-            this.label8.Name = "label8";
-            this.label8.Size = new System.Drawing.Size(63, 21);
-            this.label8.TabIndex = 7;
-            this.label8.Text = "Phone:";
+            this.lblPhone.AutoSize = true;
+            this.lblPhone.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblPhone.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(19)))), ((int)(((byte)(29)))), ((int)(((byte)(46)))));
+            this.lblPhone.Location = new System.Drawing.Point(354, 134);
+            this.lblPhone.Name = "lblPhone";
+            this.lblPhone.Size = new System.Drawing.Size(63, 21);
+            this.lblPhone.TabIndex = 7;
+            this.lblPhone.Text = "Phone:";
             // 
-            // label9
+            // lblCountry
             // 
-            this.label9.AutoSize = true;
-            this.label9.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label9.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(19)))), ((int)(((byte)(29)))), ((int)(((byte)(46)))));
-            this.label9.Location = new System.Drawing.Point(357, 172);
-            this.label9.Name = "label9";
-            this.label9.Size = new System.Drawing.Size(76, 21);
-            this.label9.TabIndex = 8;
-            this.label9.Text = "Country:";
+            this.lblCountry.AutoSize = true;
+            this.lblCountry.Font = new System.Drawing.Font("Segoe UI", 12F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.lblCountry.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(19)))), ((int)(((byte)(29)))), ((int)(((byte)(46)))));
+            this.lblCountry.Location = new System.Drawing.Point(357, 172);
+            this.lblCountry.Name = "lblCountry";
+            this.lblCountry.Size = new System.Drawing.Size(76, 21);
+            this.lblCountry.TabIndex = 8;
+            this.lblCountry.Text = "Country:";
             // 
             // pbImagePerson
             // 
+            this.pbImagePerson.Image = global::WindowsFormsApp4.Properties.Resources.Male;
             this.pbImagePerson.Location = new System.Drawing.Point(727, 77);
             this.pbImagePerson.Name = "pbImagePerson";
             this.pbImagePerson.Size = new System.Drawing.Size(129, 131);
@@ -166,9 +167,9 @@
             this.laPersonID.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(19)))), ((int)(((byte)(29)))), ((int)(((byte)(46)))));
             this.laPersonID.Location = new System.Drawing.Point(157, 17);
             this.laPersonID.Name = "laPersonID";
-            this.laPersonID.Size = new System.Drawing.Size(31, 21);
+            this.laPersonID.Size = new System.Drawing.Size(48, 21);
             this.laPersonID.TabIndex = 10;
-            this.laPersonID.Text = "???";
+            this.laPersonID.Text = "[????]";
             // 
             // laName
             // 
@@ -177,9 +178,9 @@
             this.laName.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(19)))), ((int)(((byte)(29)))), ((int)(((byte)(46)))));
             this.laName.Location = new System.Drawing.Point(157, 56);
             this.laName.Name = "laName";
-            this.laName.Size = new System.Drawing.Size(31, 21);
+            this.laName.Size = new System.Drawing.Size(48, 21);
             this.laName.TabIndex = 11;
-            this.laName.Text = "???";
+            this.laName.Text = "[????]";
             // 
             // laNationalNo
             // 
@@ -188,9 +189,9 @@
             this.laNationalNo.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(19)))), ((int)(((byte)(29)))), ((int)(((byte)(46)))));
             this.laNationalNo.Location = new System.Drawing.Point(157, 95);
             this.laNationalNo.Name = "laNationalNo";
-            this.laNationalNo.Size = new System.Drawing.Size(31, 21);
+            this.laNationalNo.Size = new System.Drawing.Size(48, 21);
             this.laNationalNo.TabIndex = 12;
-            this.laNationalNo.Text = "???";
+            this.laNationalNo.Text = "[????]";
             // 
             // laGendor
             // 
@@ -199,9 +200,9 @@
             this.laGendor.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(19)))), ((int)(((byte)(29)))), ((int)(((byte)(46)))));
             this.laGendor.Location = new System.Drawing.Point(157, 134);
             this.laGendor.Name = "laGendor";
-            this.laGendor.Size = new System.Drawing.Size(31, 21);
+            this.laGendor.Size = new System.Drawing.Size(48, 21);
             this.laGendor.TabIndex = 13;
-            this.laGendor.Text = "???";
+            this.laGendor.Text = "[????]";
             // 
             // laEmail
             // 
@@ -210,9 +211,9 @@
             this.laEmail.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(19)))), ((int)(((byte)(29)))), ((int)(((byte)(46)))));
             this.laEmail.Location = new System.Drawing.Point(157, 172);
             this.laEmail.Name = "laEmail";
-            this.laEmail.Size = new System.Drawing.Size(31, 21);
+            this.laEmail.Size = new System.Drawing.Size(48, 21);
             this.laEmail.TabIndex = 14;
-            this.laEmail.Text = "???";
+            this.laEmail.Text = "[????]";
             // 
             // laAddress
             // 
@@ -221,9 +222,9 @@
             this.laAddress.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(19)))), ((int)(((byte)(29)))), ((int)(((byte)(46)))));
             this.laAddress.Location = new System.Drawing.Point(157, 216);
             this.laAddress.Name = "laAddress";
-            this.laAddress.Size = new System.Drawing.Size(31, 21);
+            this.laAddress.Size = new System.Drawing.Size(48, 21);
             this.laAddress.TabIndex = 15;
-            this.laAddress.Text = "???";
+            this.laAddress.Text = "[????]";
             // 
             // laDateOfBirth
             // 
@@ -232,9 +233,9 @@
             this.laDateOfBirth.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(19)))), ((int)(((byte)(29)))), ((int)(((byte)(46)))));
             this.laDateOfBirth.Location = new System.Drawing.Point(482, 95);
             this.laDateOfBirth.Name = "laDateOfBirth";
-            this.laDateOfBirth.Size = new System.Drawing.Size(31, 21);
+            this.laDateOfBirth.Size = new System.Drawing.Size(48, 21);
             this.laDateOfBirth.TabIndex = 16;
-            this.laDateOfBirth.Text = "???";
+            this.laDateOfBirth.Text = "[????]";
             // 
             // laPhone
             // 
@@ -243,9 +244,9 @@
             this.laPhone.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(19)))), ((int)(((byte)(29)))), ((int)(((byte)(46)))));
             this.laPhone.Location = new System.Drawing.Point(482, 134);
             this.laPhone.Name = "laPhone";
-            this.laPhone.Size = new System.Drawing.Size(31, 21);
+            this.laPhone.Size = new System.Drawing.Size(48, 21);
             this.laPhone.TabIndex = 17;
-            this.laPhone.Text = "???";
+            this.laPhone.Text = "[????]";
             // 
             // laCountry
             // 
@@ -254,9 +255,9 @@
             this.laCountry.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(19)))), ((int)(((byte)(29)))), ((int)(((byte)(46)))));
             this.laCountry.Location = new System.Drawing.Point(482, 172);
             this.laCountry.Name = "laCountry";
-            this.laCountry.Size = new System.Drawing.Size(31, 21);
+            this.laCountry.Size = new System.Drawing.Size(48, 21);
             this.laCountry.TabIndex = 18;
-            this.laCountry.Text = "???";
+            this.laCountry.Text = "[????]";
             this.laCountry.Click += new System.EventHandler(this.laCountry_Click);
             // 
             // linkLabel1
@@ -286,15 +287,15 @@
             this.Controls.Add(this.laName);
             this.Controls.Add(this.laPersonID);
             this.Controls.Add(this.pbImagePerson);
-            this.Controls.Add(this.label9);
-            this.Controls.Add(this.label8);
-            this.Controls.Add(this.label7);
-            this.Controls.Add(this.label6);
-            this.Controls.Add(this.label5);
-            this.Controls.Add(this.label4);
-            this.Controls.Add(this.label3);
-            this.Controls.Add(this.label2);
-            this.Controls.Add(this.label1);
+            this.Controls.Add(this.lblCountry);
+            this.Controls.Add(this.lblPhone);
+            this.Controls.Add(this.lblDateOfBirth);
+            this.Controls.Add(this.lblAddress);
+            this.Controls.Add(this.lblEmail);
+            this.Controls.Add(this.lblGendor);
+            this.Controls.Add(this.lblNationalNo);
+            this.Controls.Add(this.lblFullName);
+            this.Controls.Add(this.lblPersonID);
             this.Name = "ctrlPersonCard";
             this.Size = new System.Drawing.Size(894, 262);
             this.Load += new System.EventHandler(this.ctrlPersonCard_Load);
@@ -306,15 +307,14 @@
 
         #endregion
 
-        private System.Windows.Forms.Label label1;
-        private System.Windows.Forms.Label label2;
-        private System.Windows.Forms.Label label3;
-        private System.Windows.Forms.Label label4;
-        private System.Windows.Forms.Label label5;
-        private System.Windows.Forms.Label label6;
-        private System.Windows.Forms.Label label7;
-        private System.Windows.Forms.Label label8;
-        private System.Windows.Forms.Label label9;
+        private System.Windows.Forms.Label lblPersonID;
+        private System.Windows.Forms.Label lblFullName;
+        private System.Windows.Forms.Label lblGendor;
+        private System.Windows.Forms.Label lblEmail;
+        private System.Windows.Forms.Label lblAddress;
+        private System.Windows.Forms.Label lblDateOfBirth;
+        private System.Windows.Forms.Label lblPhone;
+        private System.Windows.Forms.Label lblCountry;
         private System.Windows.Forms.PictureBox pbImagePerson;
         private System.Windows.Forms.Label laPersonID;
         private System.Windows.Forms.Label laName;
@@ -326,5 +326,6 @@
         private System.Windows.Forms.Label laPhone;
         private System.Windows.Forms.Label laCountry;
         private System.Windows.Forms.LinkLabel linkLabel1;
+        private System.Windows.Forms.Label lblNationalNo;
     }
 }

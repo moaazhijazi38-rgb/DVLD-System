@@ -97,44 +97,44 @@
             this.cmsSendPhone,
             this.cmsSendEmail});
             this.contextMenuStrip1.Name = "contextMenuStrip1";
-            this.contextMenuStrip1.Size = new System.Drawing.Size(138, 120);
+            this.contextMenuStrip1.Size = new System.Drawing.Size(181, 142);
             // 
             // cmsShow
             // 
             this.cmsShow.Name = "cmsShow";
-            this.cmsShow.Size = new System.Drawing.Size(137, 22);
+            this.cmsShow.Size = new System.Drawing.Size(180, 22);
             this.cmsShow.Text = "Show";
             this.cmsShow.Click += new System.EventHandler(this.cmsShow_Click);
             // 
             // cmsEdit
             // 
             this.cmsEdit.Name = "cmsEdit";
-            this.cmsEdit.Size = new System.Drawing.Size(137, 22);
+            this.cmsEdit.Size = new System.Drawing.Size(180, 22);
             this.cmsEdit.Text = "Edit";
             this.cmsEdit.Click += new System.EventHandler(this.cmsEdit_Click);
             // 
             // cmsDelete
             // 
             this.cmsDelete.Name = "cmsDelete";
-            this.cmsDelete.Size = new System.Drawing.Size(137, 22);
+            this.cmsDelete.Size = new System.Drawing.Size(180, 22);
             this.cmsDelete.Text = "Delete";
             this.cmsDelete.Click += new System.EventHandler(this.cmsDelete_Click);
             // 
             // toolStripMenuItem1
             // 
             this.toolStripMenuItem1.Name = "toolStripMenuItem1";
-            this.toolStripMenuItem1.Size = new System.Drawing.Size(134, 6);
+            this.toolStripMenuItem1.Size = new System.Drawing.Size(177, 6);
             // 
             // cmsSendPhone
             // 
             this.cmsSendPhone.Name = "cmsSendPhone";
-            this.cmsSendPhone.Size = new System.Drawing.Size(137, 22);
+            this.cmsSendPhone.Size = new System.Drawing.Size(180, 22);
             this.cmsSendPhone.Text = "Send Phone";
             // 
             // cmsSendEmail
             // 
             this.cmsSendEmail.Name = "cmsSendEmail";
-            this.cmsSendEmail.Size = new System.Drawing.Size(137, 22);
+            this.cmsSendEmail.Size = new System.Drawing.Size(180, 22);
             this.cmsSendEmail.Text = "Send Email";
             // 
             // cbFiltering

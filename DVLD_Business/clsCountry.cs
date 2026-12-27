@@ -24,7 +24,7 @@ namespace DVLD_Business
             _CountryID = CountryID;
             _CountryName = CountryName;
         }
-        public clsCountryDataBusiness GetCountryInfoByID(int ID)
+        static public clsCountryDataBusiness GetCountryInfoByID(int ID)
         {
             string CountryName = "" ;
             if (clsCountryDataAccess.GetCountryInfoByID(ID, ref CountryName))
@@ -34,7 +34,7 @@ namespace DVLD_Business
             else 
                 return null;
         }
-        public clsCountryDataBusiness GetCountryInfoByCountryName(string CountryName)
+        static public clsCountryDataBusiness GetCountryInfoByCountryName(string CountryName)
         {
             int ID = -1;
 

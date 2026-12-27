@@ -4,19 +4,21 @@ using System.ComponentModel;
 using System.Data;
 using System.Drawing;
 using System.Linq;
+using System.Security.Cryptography;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
 
 namespace WindowsFormsApp4
 {
-    public partial class ShowPersonInfo_Form : Form
+    public partial class frmShowPersonInfo : Form
     {
-        
-        public ShowPersonInfo_Form(int ID)
+        private int _ID;
+        public frmShowPersonInfo(int ID)
         {
             InitializeComponent();
-            ctrlPersonCard1.LoadID(ID);
+            _ID = ID;
+            ctrlPersonCard1.LoadPersonInfo(_ID);
         }
 
         private void buClose_Click(object sender, EventArgs e)
@@ -26,7 +28,7 @@ namespace WindowsFormsApp4
 
         private void ctrlPersonCard1_Load(object sender, EventArgs e)
         {
-
+            
         }
     }
 }

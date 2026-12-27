@@ -36,8 +36,8 @@ namespace DVLD_Business
             string ThirdName, string LastName, DateTime DateOfBirth, short Gendor,
             string Address, string Phone, string Email, int NationalityCountryID, string ImagePath)
         {
-            this.CountryInfo = new clsCountryDataBusiness();
-            this.CountryInfo.GetCountryInfoByID(NationalityCountryID);
+            
+            this.CountryInfo = clsCountryDataBusiness.GetCountryInfoByID(NationalityCountryID);
 
             _PersonID = PersonID;
             _NationalNo = NationalNo;
@@ -116,16 +116,32 @@ namespace DVLD_Business
             else
                 return null;
 
-        }        
+        }
+        static public clsPersonDataBusiness GetPersonInfo(string NationalNo)
+        {
+            int NationalityCountryID = 0, PersonID = -1 ;
+            DateTime DateOfBirth = DateTime.MinValue;
+            short Gendor = 0;
+            string FirstName = "", SecondName = "", ThirdName = "", LastName = "", Address = "", Phone = "", Email = "", ImagePath = "";
+
+            if (clsPersonDataAccess.Find(NationalNo,ref PersonID, ref FirstName, ref SecondName, ref ThirdName, ref LastName, ref DateOfBirth, ref Gendor, ref Address, ref Phone, ref Email, ref NationalityCountryID, ref ImagePath))
+            {
+                return new clsPersonDataBusiness(PersonID, NationalNo, FirstName, SecondName, ThirdName, LastName, DateOfBirth, Gendor
+                                       , Address, Phone, Email, NationalityCountryID, ImagePath);
+            }
+            else
+                return null;
+
+        }
         static public bool DeletePerson(int ID)
         {
             return clsPersonDataAccess.DeletePerson(ID);
         }
-        static public bool isPersonExistByID(int ID)
+        static public bool IsPersonExist(int ID)
         {
             return clsPersonDataAccess.isPersonExistByID(ID);
         }
-        static public bool isPersonExistByNationalNo(string NationalNo)
+        static public bool IsPersonExist(string NationalNo)
         {
             return clsPersonDataAccess.isPersonExistByNationalNo(NationalNo);
         }

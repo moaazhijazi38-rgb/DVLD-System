@@ -1,6 +1,6 @@
 ﻿namespace WindowsFormsApp4
 {
-    partial class ShowPersonInfo_Form
+    partial class frmShowPersonInfo
     {
         /// <summary>
         /// Required designer variable.
@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(ShowPersonInfo_Form));
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmShowPersonInfo));
             this.label1 = new System.Windows.Forms.Label();
             this.buClose = new FontAwesome.Sharp.IconButton();
             this.ctrlPersonCard1 = new WindowsFormsApp4.ctrlPersonCard();

@@ -27,9 +27,11 @@ namespace DVLD_DataAccess
                 connection.Open();
                 SqlDataReader reader = command.ExecuteReader();
 
-                isFound = true;
-
-                CountryName = (string)reader["CountryName"];
+                if(reader.Read())
+                {
+                    isFound = true;
+                    CountryName = (string)reader["CountryName"];
+                }
 
             }
             catch (Exception ex)
@@ -55,9 +57,11 @@ namespace DVLD_DataAccess
                 connection.Open();
                 SqlDataReader reader = command.ExecuteReader();
 
-                isFound = true;
-
-                CountryID = (int)reader["CountryID"];
+                if (reader.Read())
+                {
+                    isFound = true;
+                    CountryID = (int)reader["CountryID"];
+                }
 
             }
             catch (Exception ex)

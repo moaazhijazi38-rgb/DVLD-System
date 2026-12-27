@@ -12,16 +12,16 @@ using System.Windows.Forms;
 
 namespace WindowsFormsApp4
 {
-    public partial class AddEditPerson_Form : Form
+    public partial class frmAddEditPerson : Form
     {
         private int _ID = -1;
-        public AddEditPerson_Form()
+        public frmAddEditPerson()
         {
             InitializeComponent();
             labelForm.Text = "Add New Person";
         }
 
-        public AddEditPerson_Form(int ID)
+        public frmAddEditPerson(int ID)
         {
             InitializeComponent();
             _ID = ID;

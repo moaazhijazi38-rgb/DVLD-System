@@ -1,6 +1,6 @@
 ﻿namespace WindowsFormsApp4
 {
-    partial class AddEditPerson_Form
+    partial class frmAddEditPerson
     {
         /// <summary>
         /// Required designer variable.
@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(AddEditPerson_Form));
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(frmAddEditPerson));
             this.labelForm = new System.Windows.Forms.Label();
             this.ctrlAddUpdatePerson1 = new WindowsFormsApp4.ctrlAddUpdatePerson();
             this.SuspendLayout();
@@ -39,7 +39,7 @@
             this.labelForm.BackColor = System.Drawing.Color.Transparent;
             this.labelForm.Font = new System.Drawing.Font("Segoe UI", 18F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelForm.ForeColor = System.Drawing.Color.FromArgb(((int)(((byte)(19)))), ((int)(((byte)(29)))), ((int)(((byte)(46)))));
-            this.labelForm.Location = new System.Drawing.Point(285, 35);
+            this.labelForm.Location = new System.Drawing.Point(349, 34);
             this.labelForm.Name = "labelForm";
             this.labelForm.Size = new System.Drawing.Size(205, 32);
             this.labelForm.TabIndex = 1;
@@ -47,9 +47,10 @@
             // 
             // ctrlAddUpdatePerson1
             // 
-            this.ctrlAddUpdatePerson1.Location = new System.Drawing.Point(31, 97);
+            this.ctrlAddUpdatePerson1.BackColor = System.Drawing.Color.Transparent;
+            this.ctrlAddUpdatePerson1.Location = new System.Drawing.Point(32, 85);
             this.ctrlAddUpdatePerson1.Name = "ctrlAddUpdatePerson1";
-            this.ctrlAddUpdatePerson1.Size = new System.Drawing.Size(709, 359);
+            this.ctrlAddUpdatePerson1.Size = new System.Drawing.Size(825, 359);
             this.ctrlAddUpdatePerson1.TabIndex = 0;
             this.ctrlAddUpdatePerson1.Load += new System.EventHandler(this.ctrlAddUpdatePerson1_Load);
             // 
@@ -59,7 +60,7 @@
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Zoom;
-            this.ClientSize = new System.Drawing.Size(764, 456);
+            this.ClientSize = new System.Drawing.Size(891, 456);
             this.Controls.Add(this.labelForm);
             this.Controls.Add(this.ctrlAddUpdatePerson1);
             this.Name = "AddEditPerson_Form";

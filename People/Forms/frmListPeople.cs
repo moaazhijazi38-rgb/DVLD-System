@@ -11,9 +11,9 @@ using DVLD_Business;
 
 namespace WindowsFormsApp4
 {
-    public partial class People : Form
+    public partial class frmListPeople : Form
     {
-        public People()
+        public frmListPeople()
         {
             InitializeComponent();
         }
@@ -44,7 +44,7 @@ namespace WindowsFormsApp4
 
         private void buAddPerson_Click(object sender, EventArgs e)
         {
-            AddEditPerson_Form Frm = new AddEditPerson_Form();
+            frmAddEditPerson Frm = new frmAddEditPerson();
             
             Frm.ShowDialog();
 

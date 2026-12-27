@@ -247,6 +247,59 @@ namespace DVLD_DataAccess
             return isFound;
         }
 
+        static public bool Find(string NationalNo, ref int PersonID, ref string FirstName, ref string SecondName,
+                ref string ThirdName, ref string LastName, ref DateTime DateOfBirth, ref short Gendor,
+               ref string Address, ref string Phone, ref string Email, ref int NationalityCountryID, ref string ImagePath)
+        {
+            bool isFound = false;
+            SqlConnection Connection = new SqlConnection(connectionstring);
+            string query = "SELECT * FROM People Where NationalNo = @NationalNo";
+
+            SqlCommand Command = new SqlCommand(query, Connection);
+            Command.Parameters.AddWithValue("@NationalNo", NationalNo);
+
+            try
+            {
+                Connection.Open();
+                SqlDataReader Reader = Command.ExecuteReader();
+
+                if (Reader.Read())
+                {
+                    isFound = true;
+
+                    PersonID = (int)Reader["PersonID"];
+                    FirstName = (string)Reader["FirstName"];
+                    SecondName = (string)Reader["SecondName"];
+                    ThirdName = Reader["ThirdName"] != DBNull.Value ? (string)Reader["ThirdName"] : "";
+                    LastName = (string)Reader["LastName"];
+                    DateOfBirth = (DateTime)Reader["DateOfBirth"];
+                    Gendor = Convert.ToInt16(Reader["Gendor"]);
+                    Address = (string)Reader["Address"];
+                    Phone = (string)Reader["Phone"];
+                    Email = Reader["Email"] != DBNull.Value ? (string)Reader["Email"] : "";
+                    NationalityCountryID = (int)Reader["NationalityCountryID"];
+                    ImagePath = Reader["ImagePath"] != DBNull.Value ? (string)Reader["ImagePath"] : "";
+
+                }
+                else
+                    isFound = false;
+
+                Reader.Close();
+
+            }
+            catch
+            {
+                isFound = false;
+            }
+            finally
+            {
+                Connection.Close();
+            }
+
+            return isFound;
+        }
+
+
         static public bool DeletePerson(int PersonID)
         {
             bool results = false;

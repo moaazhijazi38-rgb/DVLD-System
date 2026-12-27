@@ -28,6 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
+            this.components = new System.ComponentModel.Container();
             this.laName = new System.Windows.Forms.Label();
             this.label2 = new System.Windows.Forms.Label();
             this.label3 = new System.Windows.Forms.Label();
@@ -66,6 +67,7 @@
             this.cbCountry = new System.Windows.Forms.ComboBox();
             this.label12 = new System.Windows.Forms.Label();
             this.laPersonID = new System.Windows.Forms.Label();
+            this.errorProvider1 = new System.Windows.Forms.ErrorProvider(this.components);
             ((System.ComponentModel.ISupportInitialize)(this.rbPersonImage)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox5)).BeginInit();
@@ -73,6 +75,7 @@
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).BeginInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).BeginInit();
+            ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).BeginInit();
             this.SuspendLayout();
             // 
             // laName
@@ -131,27 +134,30 @@
             this.tbFirstName.Name = "tbFirstName";
             this.tbFirstName.Size = new System.Drawing.Size(119, 20);
             this.tbFirstName.TabIndex = 5;
+            this.tbFirstName.Validating += new System.ComponentModel.CancelEventHandler(this.ValidateEmptyTextBox);
             // 
             // tbSecond
             // 
-            this.tbSecond.Location = new System.Drawing.Point(285, 62);
+            this.tbSecond.Location = new System.Drawing.Point(317, 62);
             this.tbSecond.Name = "tbSecond";
             this.tbSecond.Size = new System.Drawing.Size(119, 20);
             this.tbSecond.TabIndex = 6;
+            this.tbSecond.Validating += new System.ComponentModel.CancelEventHandler(this.ValidateEmptyTextBox);
             // 
             // tbThird
             // 
-            this.tbThird.Location = new System.Drawing.Point(410, 62);
+            this.tbThird.Location = new System.Drawing.Point(456, 63);
             this.tbThird.Name = "tbThird";
             this.tbThird.Size = new System.Drawing.Size(127, 20);
             this.tbThird.TabIndex = 7;
             // 
             // tbLast
             // 
-            this.tbLast.Location = new System.Drawing.Point(543, 62);
+            this.tbLast.Location = new System.Drawing.Point(619, 62);
             this.tbLast.Name = "tbLast";
             this.tbLast.Size = new System.Drawing.Size(125, 20);
             this.tbLast.TabIndex = 8;
+            this.tbLast.Validating += new System.ComponentModel.CancelEventHandler(this.ValidateEmptyTextBox);
             // 
             // label1
             // 
@@ -165,7 +171,7 @@
             // label6
             // 
             this.label6.AutoSize = true;
-            this.label6.Location = new System.Drawing.Point(317, 49);
+            this.label6.Location = new System.Drawing.Point(354, 49);
             this.label6.Name = "label6";
             this.label6.Size = new System.Drawing.Size(42, 13);
             this.label6.TabIndex = 10;
@@ -174,7 +180,7 @@
             // label7
             // 
             this.label7.AutoSize = true;
-            this.label7.Location = new System.Drawing.Point(458, 49);
+            this.label7.Location = new System.Drawing.Point(506, 49);
             this.label7.Name = "label7";
             this.label7.Size = new System.Drawing.Size(31, 13);
             this.label7.TabIndex = 11;
@@ -183,7 +189,7 @@
             // label8
             // 
             this.label8.AutoSize = true;
-            this.label8.Location = new System.Drawing.Point(586, 49);
+            this.label8.Location = new System.Drawing.Point(668, 49);
             this.label8.Name = "label8";
             this.label8.Size = new System.Drawing.Size(27, 13);
             this.label8.TabIndex = 12;
@@ -195,12 +201,13 @@
             this.tbNationalNo.Name = "tbNationalNo";
             this.tbNationalNo.Size = new System.Drawing.Size(119, 20);
             this.tbNationalNo.TabIndex = 13;
+            this.tbNationalNo.Validating += new System.ComponentModel.CancelEventHandler(this.tbNationalNo_Validating);
             // 
             // label9
             // 
             this.label9.AutoSize = true;
             this.label9.Font = new System.Drawing.Font("Tahoma", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label9.Location = new System.Drawing.Point(282, 99);
+            this.label9.Location = new System.Drawing.Point(340, 99);
             this.label9.Name = "label9";
             this.label9.Size = new System.Drawing.Size(96, 16);
             this.label9.TabIndex = 14;
@@ -210,7 +217,7 @@
             // 
             this.dtpDateOfBirth.Cursor = System.Windows.Forms.Cursors.Hand;
             this.dtpDateOfBirth.Format = System.Windows.Forms.DateTimePickerFormat.Short;
-            this.dtpDateOfBirth.Location = new System.Drawing.Point(421, 99);
+            this.dtpDateOfBirth.Location = new System.Drawing.Point(478, 99);
             this.dtpDateOfBirth.Name = "dtpDateOfBirth";
             this.dtpDateOfBirth.Size = new System.Drawing.Size(105, 20);
             this.dtpDateOfBirth.TabIndex = 15;
@@ -243,7 +250,7 @@
             // 
             this.label10.AutoSize = true;
             this.label10.Font = new System.Drawing.Font("Tahoma", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label10.Location = new System.Drawing.Point(326, 129);
+            this.label10.Location = new System.Drawing.Point(384, 129);
             this.label10.Name = "label10";
             this.label10.Size = new System.Drawing.Size(52, 16);
             this.label10.TabIndex = 18;
@@ -251,10 +258,11 @@
             // 
             // tbPhone
             // 
-            this.tbPhone.Location = new System.Drawing.Point(421, 125);
+            this.tbPhone.Location = new System.Drawing.Point(471, 129);
             this.tbPhone.Name = "tbPhone";
             this.tbPhone.Size = new System.Drawing.Size(116, 20);
             this.tbPhone.TabIndex = 19;
+            this.tbPhone.Validating += new System.ComponentModel.CancelEventHandler(this.ValidateEmptyTextBox);
             // 
             // tbEmail
             // 
@@ -262,20 +270,22 @@
             this.tbEmail.Name = "tbEmail";
             this.tbEmail.Size = new System.Drawing.Size(119, 20);
             this.tbEmail.TabIndex = 20;
+            this.tbEmail.Validating += new System.ComponentModel.CancelEventHandler(this.tbEmail_Validating);
             // 
             // tbAddress
             // 
             this.tbAddress.Location = new System.Drawing.Point(160, 201);
             this.tbAddress.Multiline = true;
             this.tbAddress.Name = "tbAddress";
-            this.tbAddress.Size = new System.Drawing.Size(377, 77);
+            this.tbAddress.Size = new System.Drawing.Size(423, 88);
             this.tbAddress.TabIndex = 21;
+            this.tbAddress.Validating += new System.ComponentModel.CancelEventHandler(this.ValidateEmptyTextBox);
             // 
             // label11
             // 
             this.label11.AutoSize = true;
             this.label11.Font = new System.Drawing.Font("Tahoma", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label11.Location = new System.Drawing.Point(314, 162);
+            this.label11.Location = new System.Drawing.Point(372, 161);
             this.label11.Name = "label11";
             this.label11.Size = new System.Drawing.Size(64, 16);
             this.label11.TabIndex = 22;
@@ -284,7 +294,7 @@
             // rbPersonImage
             // 
             this.rbPersonImage.Image = global::WindowsFormsApp4.Properties.Resources.Male;
-            this.rbPersonImage.Location = new System.Drawing.Point(545, 96);
+            this.rbPersonImage.Location = new System.Drawing.Point(619, 99);
             this.rbPersonImage.Name = "rbPersonImage";
             this.rbPersonImage.Size = new System.Drawing.Size(123, 120);
             this.rbPersonImage.SizeMode = System.Windows.Forms.PictureBoxSizeMode.Zoom;
@@ -296,7 +306,7 @@
             // 
             this.pictureBox6.Cursor = System.Windows.Forms.Cursors.Help;
             this.pictureBox6.Image = global::WindowsFormsApp4.Properties.Resources.phone_call;
-            this.pictureBox6.Location = new System.Drawing.Point(384, 126);
+            this.pictureBox6.Location = new System.Drawing.Point(442, 129);
             this.pictureBox6.Name = "pictureBox6";
             this.pictureBox6.Size = new System.Drawing.Size(31, 27);
             this.pictureBox6.TabIndex = 28;
@@ -326,7 +336,7 @@
             // 
             this.pictureBox3.Cursor = System.Windows.Forms.Cursors.Help;
             this.pictureBox3.Image = global::WindowsFormsApp4.Properties.Resources.calendar;
-            this.pictureBox3.Location = new System.Drawing.Point(384, 96);
+            this.pictureBox3.Location = new System.Drawing.Point(442, 96);
             this.pictureBox3.Name = "pictureBox3";
             this.pictureBox3.Size = new System.Drawing.Size(31, 27);
             this.pictureBox3.TabIndex = 25;
@@ -354,7 +364,7 @@
             // 
             // buClose
             // 
-            this.buClose.Location = new System.Drawing.Point(461, 307);
+            this.buClose.Location = new System.Drawing.Point(550, 307);
             this.buClose.Name = "buClose";
             this.buClose.Size = new System.Drawing.Size(106, 33);
             this.buClose.TabIndex = 30;
@@ -364,7 +374,7 @@
             // 
             // buSave
             // 
-            this.buSave.Location = new System.Drawing.Point(589, 307);
+            this.buSave.Location = new System.Drawing.Point(662, 307);
             this.buSave.Name = "buSave";
             this.buSave.Size = new System.Drawing.Size(106, 33);
             this.buSave.TabIndex = 31;
@@ -379,7 +389,7 @@
             // llSetImage
             // 
             this.llSetImage.AutoSize = true;
-            this.llSetImage.Location = new System.Drawing.Point(543, 233);
+            this.llSetImage.Location = new System.Drawing.Point(616, 233);
             this.llSetImage.Name = "llSetImage";
             this.llSetImage.Size = new System.Drawing.Size(56, 13);
             this.llSetImage.TabIndex = 32;
@@ -390,7 +400,7 @@
             // llRemoveImage
             // 
             this.llRemoveImage.AutoSize = true;
-            this.llRemoveImage.Location = new System.Drawing.Point(622, 233);
+            this.llRemoveImage.Location = new System.Drawing.Point(696, 233);
             this.llRemoveImage.Name = "llRemoveImage";
             this.llRemoveImage.Size = new System.Drawing.Size(46, 13);
             this.llRemoveImage.TabIndex = 33;
@@ -402,7 +412,7 @@
             // cbCountry
             // 
             this.cbCountry.FormattingEnabled = true;
-            this.cbCountry.Location = new System.Drawing.Point(421, 162);
+            this.cbCountry.Location = new System.Drawing.Point(471, 162);
             this.cbCountry.Name = "cbCountry";
             this.cbCountry.Size = new System.Drawing.Size(112, 21);
             this.cbCountry.TabIndex = 34;
@@ -427,6 +437,10 @@
             this.laPersonID.Size = new System.Drawing.Size(25, 16);
             this.laPersonID.TabIndex = 36;
             this.laPersonID.Text = "???";
+            // 
+            // errorProvider1
+            // 
+            this.errorProvider1.ContainerControl = this;
             // 
             // ctrlAddUpdatePerson
             // 
@@ -470,7 +484,7 @@
             this.Controls.Add(this.label2);
             this.Controls.Add(this.laName);
             this.Name = "ctrlAddUpdatePerson";
-            this.Size = new System.Drawing.Size(713, 354);
+            this.Size = new System.Drawing.Size(791, 354);
             this.Load += new System.EventHandler(this.ctrlAddUpdatePerson_Load);
             ((System.ComponentModel.ISupportInitialize)(this.rbPersonImage)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox6)).EndInit();
@@ -479,6 +493,7 @@
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox3)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox2)).EndInit();
             ((System.ComponentModel.ISupportInitialize)(this.pictureBox1)).EndInit();
+            ((System.ComponentModel.ISupportInitialize)(this.errorProvider1)).EndInit();
             this.ResumeLayout(false);
             this.PerformLayout();
 
@@ -524,5 +539,6 @@
         private System.Windows.Forms.ComboBox cbCountry;
         private System.Windows.Forms.Label label12;
         private System.Windows.Forms.Label laPersonID;
+        private System.Windows.Forms.ErrorProvider errorProvider1;
     }
 }

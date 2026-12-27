@@ -85,7 +85,7 @@ namespace WindowsFormsApp4
 
 
 
-            AddEditPerson_Form Frm = new AddEditPerson_Form(ID);
+            frmAddEditPerson Frm = new frmAddEditPerson(ID);
 
             Frm.ShowDialog();
 
@@ -114,7 +114,7 @@ namespace WindowsFormsApp4
         {
             int ID = (int)ctrdgPeoples.CurrentRow.Cells[0].Value;
 
-            ShowPersonInfo_Form frm = new ShowPersonInfo_Form(ID);
+            frmShowPersonInfo frm = new frmShowPersonInfo(ID);
             frm.ShowDialog();
 
         }
